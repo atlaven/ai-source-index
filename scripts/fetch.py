@@ -41,17 +41,21 @@ def main():
     with open(ROOT / "data" / "citations.csv", "w", newline="") as fd, \
          open(ROOT / "data" / "cited_urls.csv", "w", newline="") as fu:
         wd, wu = csv.writer(fd), csv.writer(fu)
-        wd.writerow(COLUMNS + ["domain"])
-        wu.writerow(COLUMNS + ["url"])
+        wd.writerow(COLUMNS + ["domain", "no_answer"])
+        wu.writerow(COLUMNS + ["url", "no_answer"])
         for payload in payloads:
             for w in payload["weeks"]:
                 for r in w["rows"]:
                     base = [w["week"], w["capturedAt"], w["instrument"], r["queryId"], r["question"],
                             r["shape"], r["engine"], r["role"], r["status"], r.get("failureClass", "")]
+                    # Last column, so readers that take columns by position keep working: "true" when
+                    # the engine gave no answer at all (for Google AI Overviews, none was shown).
+                    # An empty domain with no_answer "false" is an answer that cited no website.
+                    no_answer = "true" if r.get("noAnswer") else "false"
                     for d in (r.get("domains") or [""]):
-                        wd.writerow(base + [d])
+                        wd.writerow(base + [d, no_answer])
                     for u in (r.get("citedUrls") or [""]):
-                        wu.writerow(base + [u])
+                        wu.writerow(base + [u, no_answer])
     print(f"{len(weeks)} weeks: {', '.join(sorted(weeks))}")
 
 
