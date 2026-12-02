@@ -28,12 +28,13 @@ Discussion: https://www.reddit.com/r/AISourceIndex/ (each Monday's results, a qu
 | `analysis/cross-engine/` | Do the six engines cite the same sources for the same question? Ten weekly runs, W36 to W45 2026: pairwise overlap, how many engines cite each domain, each engine's solo share and its week-over-week self-overlap. `cross_engine.py`, `per_week.py`, an independent Node recount and their outputs. |
 | `studies/first-eight-weeks/` | The first-eight-weeks study (W36 to W43 2026): `rows.csv` (11,667 rows), `results.json` (every published number) and `recount.py`, which rebuilds the numbers and prints `ALL MATCH`. Report: https://promvia.app/ai-source-index/first-eight-weeks |
 
-Columns in both CSVs: `week, captured_at, instrument, query_id, question, shape, engine, role, status, failure_class`, then `domain` or `url`.
+Columns in both CSVs: `week, captured_at, instrument, query_id, question, shape, engine, role, status, failure_class`, then `domain` or `url`, then `no_answer` (added 2 December 2026, always the last column).
 
-- `shape` is the kind of question: `best`, `alternatives`, `compare` or `howto-buy`.
+- `shape` is the kind of question: `best`, `alternatives`, `compare`, `howto-buy` or, from W49 2026, `opinion`.
 - `role` is `answer` for an answer engine and `proxy` for Bing, which stood in for Copilot in the early weeks. Leave proxy rows out of any total across engines.
 - `status` is `ok` or `failed`. A failed answer is coverage, never a citation; `failure_class` says why, from a closed set.
 - An answer that cited nothing (or failed) still has one row with an empty `domain` or `url`. Filter those out before counting citations; keep them when counting coverage.
+- `no_answer` is `true` when the engine gave no answer at all for that question (for Google AI Overviews: no Overview was shown), and `false` otherwise. An empty `domain` with `no_answer` `false` is an answer that cited no website. Before this column existed the two could not be told apart from the CSV alone.
 - A domain is counted once per answer however many of its pages the answer cited.
 
 ## Method and limits
