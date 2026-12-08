@@ -13,6 +13,7 @@
   "a row with shape 'opinion' (question list v2 onward) counts only in byShape, noSource.byShape and breakdownCoverage; every other table — top domains, distinct domains, the source mix, coverage, the no-source total, movers — counts the other rows, the week's `promptCount` headline questions"
  ],
  "weeksAvailable": [
+  "2026-W50",
   "2026-W49",
   "2026-W48",
   "2026-W47",
