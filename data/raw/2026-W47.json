@@ -10,9 +10,12 @@
   "`domains` is derived from `citedUrls`: grounding redirects and Google search/shopping links resolve to no domain and drop out",
   "an answer-engine row with `noAnswer: true` got no answer at all (e.g. Google showed no AI Overview); an `ok` row without it answered, with or without sources",
   "an `ok` answer-engine row without `noAnswer` is an answer; one with empty `domains` cited no source — /latest's `noSource` counts exactly these, per engine and per question shape",
+  "an `ok` aioverviews row may carry `aiOverviewOnPage` (did Google show an Overview at all) and, from 2026-12-09, `organicTop10` (Google's organic results 1-10 for the same question from the same response, rank and URL); absent means not recorded, and neither enters any table",
+  "each `organicTop10` entry may carry `domain` (lowercase host, no leading www — the same unit as `domains`): read from Google's display path at capture, or from the resolved link; a `url` on google.com/goto is resolved to the destination within about a day of capture where Google's link still resolves; an entry without `domain` has a site we could not read — never treat it as absent from page one",
   "a row with shape 'opinion' (question list v2 onward) counts only in byShape, noSource.byShape and breakdownCoverage; every other table — top domains, distinct domains, the source mix, coverage, the no-source total, movers — counts the other rows, the week's `promptCount` headline questions"
  ],
  "weeksAvailable": [
+  "2026-W51",
   "2026-W50",
   "2026-W49",
   "2026-W48",
@@ -124,7 +127,8 @@
       "https://www.facebook.com/groups/yesoulfitness/posts/1470767470814268/",
       "https://www.bikeradar.com/advice/buyers-guides/best-free-indoor-cycling-apps",
       "https://www.cyclingnews.com/features/indoor-cycling-apps/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "06b1df51-f8c6-4623-8be0-4d54890bfc6d",
@@ -276,7 +280,8 @@
       "https://www.hustlermarketing.com/the-complete-guide-to-ecommerce-email-flows-in-2026-with-templates/",
       "https://www.ampmails.com/blog/best-email-marketing-for-small-business",
       "https://ecomsutra.com/blog/best-ecommerce-email-marketing-software/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "11902c42-f9cc-4d6a-98c6-4731b1e4e91d",
@@ -429,7 +434,8 @@
       "https://www.facebook.com/fb-answers/fidelity-vs-vanguard-etfs/",
       "https://www.facebook.com/financeteacherellaedubas/posts/people-can-spend-hours-arguing-about-fidelity-vs-vanguard-like-theyre-choosing-s/122167529258412593/",
       "https://www.reddit.com/r/personalfinance/comments/fbkqsq/best_place_to_start_an_index_fund_vanguard_schwab/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "2af87446-4d0b-4fa4-b249-daca5340a394",
@@ -540,7 +546,8 @@
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:17253672329479165494,catalogid:14535073072716452909,gpcid:9538762186934112124&ibp=oshop",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:6599850966781491275,catalogid:5715835677260682031,gpcid:15468261101225392562,mid:576462912475550014&ibp=oshop",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:1796928938840738652,catalogid:4092943321990996683,gpcid:1442866121736445161,mid:576462912482712958&ibp=oshop"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "2b9e16db-3e45-4cac-90a7-1723e637b1ea",
@@ -685,7 +692,8 @@
       "https://www.quora.com/What-is-the-difference-between-headspace-and-headspace-plus",
       "https://mobilecoderz.com/blog/meditation-app-like-headspace-and-calm/",
       "https://support.calm.com/hc/en-us/articles/360044707294-What-Free-Content-is-Available-on-the-Calm-App"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "2c7b05db-9e33-4b71-94d0-566421d035ca",
@@ -832,7 +840,8 @@
       "https://www.rtings.com/vacuum/reviews/best/cordless",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:1367069861150642548,catalogid:16635596370099985220,gpcid:9051474999879472359,mid:576462913325756053&ibp=oshop",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:5355891528514436191,catalogid:15620370417513236005,gpcid:8279306426685445848,mid:576462884361059131&ibp=oshop"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "41b7f258-3385-447a-8bd6-25b204c1b30f",
@@ -950,7 +959,8 @@
       "https://www.reddit.com/r/PostgreSQL/comments/vc5el5/best_managed_postgresql_cloud_service_with_free/",
       "https://www.reddit.com/r/Hosting/comments/1iw0yyw/fastest_hosting_with_postgresql/",
       "https://upcloud.com/global/postgresql-managed-databases/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "44134799-17cd-492a-88f5-3630e44e42d1",
@@ -1070,7 +1080,8 @@
       "https://www.consciouslifeandstyle.com/sustainable-ethical-basics-brands/",
       "https://www.youtube.com/shorts/3PKjtvSNlcE",
       "https://ecocart.io/womens-sustainable-clothing-brands/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "4436dcc2-cca9-4aa3-b32d-f562505a20ca",
@@ -1238,7 +1249,8 @@
       "https://www.facebook.com/MattressFirm/videos/how-can-you-tell-if-a-mattress-is-too-firm-or-too-soft-a-bed-thats-too-firm-can-/1905488620832806/",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:6254324221364941349,catalogid:11495854155969498306,gpcid:12408289322423142328,mid:576462895428837055&ibp=oshop",
       "https://www.lucasfurniturestore.com/how-to-choose-a-mattress-for-back-pain/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "46c51bdb-5db1-4e12-ba2d-db35e3ac4997",
@@ -1367,7 +1379,8 @@
       "https://project-management.com/top-10-project-management-software/",
       "https://www.quora.com/What-is-the-best-way-to-choose-the-right-Project-Management-software-for-your-company",
       "https://windysoftware.net/software/do-you-need-the-best-project-management-software"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "51b6e735-fb66-4407-b997-1c4bce48db17",
@@ -1490,7 +1503,8 @@
       "https://www.mavr.app/blog/best-electrolyte-drinks-for-runners",
       "https://www.trailrunnermag.com/nutrition/race-day-nutrition-nutrition/the-runners-complete-guide-to-electrolytes/",
       "https://www.fleetfeet.com/hydration-guide-for-runners/best-hydration-products-for-runners"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "520df98a-a7be-4fbb-96da-b8d2e1ed0e3c",
@@ -1645,7 +1659,8 @@
       "https://socialbee.com/blog/i-reviewed-social-media-schedulers/",
       "https://www.youtube.com/shorts/629sG_LHB8g",
       "https://www.linkedin.com/posts/bufferapp_the-best-social-media-scheduling-tools-in-activity-7338905192278511617-3Gxt"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "57108ded-9266-4d51-bd17-086ee97dbd66",
@@ -1763,7 +1778,8 @@
       "http://39.100.117.84:3000/best-robot-vaccum-for-pet-hair5469/best-robot-vacuums-for-pets2001/wiki/How-To-Choose-The-Right-Best-Robot-Vacuum-For-Pets-On-The-Internet",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:14976601582167102498,catalogid:14346609823648974594,gpcid:13697877440187338964&ibp=oshop",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:15840111704802571877,catalogid:11813497289879926314,gpcid:6489146385081443087,mid:576462567098381906&ibp=oshop"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "5ccc3cc5-bd2f-4fff-8dda-988aa24ead37",
@@ -1864,7 +1880,8 @@
       "https://medium.com/@shane_barker/the-best-email-platforms-other-than-mailchimp-2c59062c8cd3",
       "https://instantdm.com/blog/why-creators-are-leaving-mailchimp",
       "https://www.smartlead.ai/blog/best-email-marketing-automation-tools"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "5f161737-12fc-4238-9e1f-48f44301902d",
@@ -2036,7 +2053,8 @@
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:13279693284583052605,catalogid:6510467233871332565,gpcid:2326206336258080903,mid:576462916259815680&ibp=oshop",
       "https://www.flexispot.ca/spine-care-center/which-standing-desk-will-you-pick",
       "https://urbanicafurniture.com/blogs/urbanica/sit-or-stand-desk-decision-guide"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "625286b8-a865-437c-81c0-6de23624a5cd",
@@ -2180,7 +2198,8 @@
       "https://aquiva.com/blog/heroku-enterprise-end-of-sale-fy26",
       "https://expresstech.io/heroku-vs-render-an-honest-comparison-for-2026/",
       "https://www.youtube.com/watch?v=sYTDCyNDaYU&vl=en-US"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "649e3e1a-9fb4-4f8b-9c96-5747d1e08e7d",
@@ -2342,7 +2361,8 @@
       "https://www.reddit.com/r/PPC/comments/169hh7t/what_landing_page_builder_do_you_use_for_your_ads/",
       "https://profitbooks.net/best-landing-page-builders/",
       "https://www.quora.com/What-is-the-best-and-cheapest-landing-page-builder"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "66154d2c-3d26-41d2-b313-65540a94ba22",
@@ -2496,7 +2516,8 @@
       "https://www.deeploi.io/magazine/slack-vs-microsoft-teams-smb-comparison",
       "https://www.businessinsider.com/slack-vs-microsoft-teams-coronavirus-crisis-remote-work-2020-3",
       "https://www.youtube.com/watch?v=4q_C82saWy4"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "66b66053-05c6-4f72-afcf-8231f9f2a981",
@@ -2631,7 +2652,8 @@
       "https://awardwallet.com/credit-cards/no-foreign-transaction-fee/",
       "https://compute-beta.qa.bankrate.com/credit-cards/travel/best-credit-cards-international-travel/",
       "https://www.faroway.ai/blog/best-credit-cards-international-travel"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "69b06367-cc1d-46a4-b332-673ba2a0bf5d",
@@ -2767,7 +2789,8 @@
       "https://www.xda-developers.com/tried-dozens-notion-alternatives-only-ones-worth-using/",
       "https://itsfoss.com/notion-alternatives/",
       "https://www.youtube.com/watch?v=rSHjnsYOB2g"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "6c4d082b-42a4-4a37-9c17-64472838d95a",
@@ -2897,7 +2920,8 @@
       "https://www.youtube.com/watch?v=vekGwH8yxXU&t=17",
       "https://www.level8cases.com/blogs/blog/quality-luggage-buying-checklist-what-to-inspect-before-purchase",
       "https://www.level8cases.com/blogs/blog/things-to-consider-when-buying-check-in-luggage"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "6d9b4123-5efd-476d-b149-b301cd7547b1",
@@ -3021,7 +3045,8 @@
       "https://www.cnbc.com/select/best-international-money-transfer-app/",
       "https://www.investopedia.com/the-best-money-transfer-apps-8779822",
       "https://www.bitdegree.org/money-transfer-service-comparison/remitly-vs-xe"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "80252f31-5e83-433b-b4f4-6fc2402a519e",
@@ -3157,7 +3182,8 @@
      "status": "ok",
      "noAnswer": true,
      "domains": [],
-     "citedUrls": []
+     "citedUrls": [],
+     "aiOverviewOnPage": false
     },
     {
      "queryId": "8c32cb23-8550-49d8-96d5-7ce9423a6f06",
@@ -3314,7 +3340,8 @@
       "https://www.facebook.com/groups/wetravelitaly/posts/2461708507590699/",
       "https://www.instagram.com/reel/DcUeXXBOgf7/",
       "https://www.theguardian.com/travel/2025/jan/15/a-break-from-the-accommodation-mega-sites-the-best-alternative-booking-platforms"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "8ed53ea2-3801-443b-ac5f-e5df12f77eb3",
@@ -3478,7 +3505,8 @@
       "https://www.rtings.com/headphones/reviews/best/noise-cancelling-headphones-under-200",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:17980966366611098692,catalogid:12559539207535203399,gpcid:4567621416211960809,mid:576462883263422979&ibp=oshop",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:7126837003318157896,catalogid:3615635155812393863,gpcid:4567621416211960809,mid:576462883263422979&ibp=oshop"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "90e6d1c3-b47a-41d9-b680-640ebf1141cc",
@@ -3650,7 +3678,8 @@
       "https://www.devtoolreviews.com/reviews/vercel-vs-netlify",
       "https://www.youtube.com/watch?v=2bqSIVtF4jc",
       "https://blog.vibecoder.me/vercel-vs-netlify-vs-cloudflare-pages"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "91d2efd5-86cc-45db-b08b-c9578675bd03",
@@ -3791,7 +3820,8 @@
       "https://www.youtube.com/watch?v=iYLibklTUdc",
       "https://www.youtube.com/watch?v=--_-F-jpnuE&vl=en",
       "https://conrad.studio/blog/woocommerce-vs-shopify"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "9443cba7-513d-47e6-b892-eda9f14468b8",
@@ -3924,7 +3954,8 @@
      "status": "ok",
      "noAnswer": true,
      "domains": [],
-     "citedUrls": []
+     "citedUrls": [],
+     "aiOverviewOnPage": false
     },
     {
      "queryId": "a90a559e-4383-4737-802b-b31306eeb582",
@@ -4095,7 +4126,8 @@
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:5844173794476086891,catalogid:17687877838820488608,gpcid:16779229218194967236&ibp=oshop",
       "https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:17905363444680208817,catalogid:15668509061274235079,gpcid:17757082433969280319,mid:576462555770603581&ibp=oshop",
       "https://www.brooksrunning.com/en_us/featured/solutions/flat-feet-running-shoes/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "aa15a844-6909-4203-b882-a0206fa14740",
@@ -4239,7 +4271,8 @@
      "status": "ok",
      "noAnswer": true,
      "domains": [],
-     "citedUrls": []
+     "citedUrls": [],
+     "aiOverviewOnPage": false
     },
     {
      "queryId": "aae509d2-04f5-4f5d-a3c3-ea96b9aa454d",
@@ -4394,7 +4427,8 @@
       "https://www.tiktok.com/@orlianyot/video/7700186259481791774",
       "https://thedailybrit.co.uk/study-reveals-the-most-affordable-booking-comparison-sites-for-travellers/",
       "https://www.9travel.net/travelsites/hotels/hotelscom-vs-booking/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "ad36d93f-778e-4a50-a6e8-28f24b83e76e",
@@ -4545,7 +4579,8 @@
       "https://eclear.com/knowledge/e-invoicing/eu-e-invoicing-country-compliance-standards-mandates/",
       "https://wise.com/us/blog/best-invoicing-software-for-freelancers",
       "https://www.youtube.com/watch?v=fw3P_Wn7wGA&t=196"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "b196c3c8-262d-4d33-b1e1-5047f6305b10",
@@ -4719,7 +4754,8 @@
       "https://www.tiktok.com/@thoughtsofatraveller/video/7599789092519349527",
       "https://www.tiktok.com/@xela.travels/video/7572256506070961430",
       "https://www.instagram.com/reel/DXrQv8Yjsqb/?hl=en"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "caf6e10d-bd5d-4343-8d9b-bdc9830e02d9",
@@ -4848,7 +4884,8 @@
       "https://www.facebook.com/groups/thereadingnookonfb/posts/1132081229508473/",
       "https://www.pocket-lint.com/reasons-to-choose-kindle-paperwhite-over-kobo-clara/",
       "https://www.ereadersforum.com/threads/new-kindle-paperwhite-vs-kobo-clara-bw-at-same-price.10236/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "cd9761ae-9445-4cad-85e6-7300ccae08ef",
@@ -5012,7 +5049,8 @@
       "https://www.youtube.com/watch?v=mhFW1CMX1ow&t=183",
       "https://www.youtube.com/watch?v=Jy_XJQXimQk&t=164",
       "https://www.creditkarma.com/money/i/high-yield-savings-accounts"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "dc5701f4-111e-4587-afa1-8adb2343e152",
@@ -5170,7 +5208,8 @@
       "https://www.cloudzero.com/blog/application-monitoring-tools/",
       "https://www.geeksforgeeks.org/node-js/node-js-api-monitoring-tools/",
       "https://www.quora.com/Which-Node-JS-backend-monitoring-solution-should-I-use"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "e25b2c07-d7c0-4d06-8ecd-04b11b3b4ac8",
@@ -5302,7 +5341,8 @@
       "https://billwidmer.com/semrush-vs-ahrefs/",
       "https://www.ecommercetrix.com/merchant-tool-reviews/ahrefs-vs-semrush/",
       "https://www.quora.com/What-are-the-pros-and-cons-of-using-SEMrush-vs-Ahrefs-for-SEO-purposes-Which-one-do-you-prefer-and-why"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "e7a2cc8d-7e1c-45c0-9171-77e84501a3f9",
@@ -5443,7 +5483,8 @@
       "https://contenteratechspace.com/blog/top-10-open-source-devops-tools-you-must-know/",
       "https://octopus.com/devops/github-actions/github-actions-vs-circle-ci/",
       "https://deployflow.co/blog/5-noteworthy-open-source-devops-tools-for-automation/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "f1a89921-303c-4792-9f43-50054cfe6421",
@@ -5570,7 +5611,8 @@
       "https://www.leadsquared.com/learn/sales/best-crm-software-for-startups/",
       "https://trialitfirst.com/blog/best-crm-software-for-small-business",
       "https://setshape.com/blog/best-crm-for-small-business"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "f5a01c1b-7b7e-4d97-95a6-deb2c6829f1d",
@@ -5693,7 +5735,8 @@
       "https://www.reddit.com/r/Bogleheads/comments/1pgwgra/curious_about_robo_advisors_which_ones_actually/",
       "https://www.reddit.com/r/investingforbeginners/comments/1jhfj5b/what_roboadvisor_do_you_recommend_for_a_beginner/",
       "https://www.cnbc.com/select/best-robo-advisors/"
-     ]
+     ],
+     "aiOverviewOnPage": true
     },
     {
      "queryId": "f90a8f4f-99aa-4abf-b183-491bf2fff563",

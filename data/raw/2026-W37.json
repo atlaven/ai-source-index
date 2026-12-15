@@ -10,9 +10,12 @@
   "`domains` is derived from `citedUrls`: grounding redirects and Google search/shopping links resolve to no domain and drop out",
   "an answer-engine row with `noAnswer: true` got no answer at all (e.g. Google showed no AI Overview); an `ok` row without it answered, with or without sources",
   "an `ok` answer-engine row without `noAnswer` is an answer; one with empty `domains` cited no source — /latest's `noSource` counts exactly these, per engine and per question shape",
+  "an `ok` aioverviews row may carry `aiOverviewOnPage` (did Google show an Overview at all) and, from 2026-12-09, `organicTop10` (Google's organic results 1-10 for the same question from the same response, rank and URL); absent means not recorded, and neither enters any table",
+  "each `organicTop10` entry may carry `domain` (lowercase host, no leading www — the same unit as `domains`): read from Google's display path at capture, or from the resolved link; a `url` on google.com/goto is resolved to the destination within about a day of capture where Google's link still resolves; an entry without `domain` has a site we could not read — never treat it as absent from page one",
   "a row with shape 'opinion' (question list v2 onward) counts only in byShape, noSource.byShape and breakdownCoverage; every other table — top domains, distinct domains, the source mix, coverage, the no-source total, movers — counts the other rows, the week's `promptCount` headline questions"
  ],
  "weeksAvailable": [
+  "2026-W51",
   "2026-W50",
   "2026-W49",
   "2026-W48",
