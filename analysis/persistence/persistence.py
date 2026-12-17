@@ -4,7 +4,7 @@ How long does an AI citation last? Week-over-week persistence of cited domains (
 Promvia AI Source Index, W36-W41 2026. Standard library only.
 
 Input : raw/2026-W36.json ... raw/2026-W41.json, saved unmodified from
-        https://promvia.app/api/public/ai-source-index/rows?week=<week>
+        https://promvia.ai/api/public/ai-source-index/rows?week=<week>
 Output: results.json  every number, with its numerator and denominator
         rows.csv      one line per (week pair, question, engine, cited domain) observation used
         urls.csv      the same at URL level

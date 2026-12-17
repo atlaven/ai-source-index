@@ -6,7 +6,7 @@ domains an answer cites, and how much the two surfaces' sources overlap for the 
 the same run. Standard library only.
 
 Input : ../2026-10-07-citation-persistence/raw/2026-W36.json ... 2026-W41.json, saved unmodified
-        from https://promvia.app/api/public/ai-source-index/rows?week=<week> (CC BY 4.0)
+        from https://promvia.ai/api/public/ai-source-index/rows?week=<week> (CC BY 4.0)
 Output: results.json   every number, as k / n with a 95% Wilson interval where it is a rate
 Run   : python3 -I aio_aimode.py     (from this directory)
 

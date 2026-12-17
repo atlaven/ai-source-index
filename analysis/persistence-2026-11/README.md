@@ -5,7 +5,7 @@ AI Source Index, 3 September to 9 November 2026. The two scripts are the same co
 weeks extended to W46 and the printed labels corrected.
 
 - `raw/` — the public rows, saved unmodified from
-  `https://promvia.app/api/public/ai-source-index/rows?week=<week>` (CC BY 4.0).
+  `https://promvia.ai/api/public/ai-source-index/rows?week=<week>` (CC BY 4.0).
 - `persistence.py` — every number, written to `results.json`, `rows.csv`, `urls.csv`;
   printed summary in `persistence-output.txt`.
 - `crosscheck.mjs` — independent Node recount; `crosscheck-output.txt` ends with
@@ -17,4 +17,4 @@ Legacy parts, kept so the code stays identical to the first study, not used in t
   meant "every run" in the six-week study;
 - `reddit_crosscheck`: reproduces the 2026-10-05 Reddit figure for the W40→W41 pair only.
 
-Published in the guide: https://promvia.app/blog/how-long-ai-citations-last (update of 2026-11-13).
+Published in the guide: https://promvia.ai/blog/how-long-ai-citations-last (update of 2026-11-13).

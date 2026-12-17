@@ -15,7 +15,7 @@ import json
 import pathlib
 import urllib.request
 
-API = "https://promvia.app/api/public/ai-source-index/rows"
+API = "https://promvia.ai/api/public/ai-source-index/rows"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 

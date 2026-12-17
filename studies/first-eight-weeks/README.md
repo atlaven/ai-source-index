@@ -4,8 +4,8 @@ Every week from 3 September to 19 October 2026 (UTC), the same 40 buyer question
 engines — ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and Google AI Mode — and every source
 each answer cited was recorded. 1,920 checks, 1,883 answered.
 
-Published by [Promvia](https://promvia.app) (Atlaven, Netherlands, KvK 42199783). The report built on this data:
-https://promvia.app/ai-source-index/first-eight-weeks — weekly updates and discussion: r/AISourceIndex.
+Published by [Promvia](https://promvia.ai) (Atlaven, Netherlands, KvK 42199783). The report built on this data:
+https://promvia.ai/ai-source-index/first-eight-weeks — weekly updates and discussion: r/AISourceIndex.
 
 ## Files
 
@@ -34,4 +34,4 @@ https://promvia.app/ai-source-index/first-eight-weeks — weekly updates and dis
 Data: CC BY 4.0. Script: MIT.
 
 > Promvia (2026). *AI Source Index: what six AI answer engines cited, 2026-W36 – W43.*
-> https://promvia.app/ai-source-index/first-eight-weeks
+> https://promvia.ai/ai-source-index/first-eight-weeks

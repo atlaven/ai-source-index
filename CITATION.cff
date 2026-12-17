@@ -4,8 +4,8 @@ title: "Promvia AI Source Index"
 type: dataset
 authors:
   - name: "Promvia (Atlaven)"
-    website: "https://promvia.app"
-url: "https://promvia.app/ai-source-index"
+    website: "https://promvia.ai"
+url: "https://promvia.ai/ai-source-index"
 repository-code: "https://github.com/atlaven/ai-source-index"
 license: CC-BY-4.0
 version: "1.0.0"

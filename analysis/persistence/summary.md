@@ -7,7 +7,7 @@ re-derived independently by `crosscheck.mjs` (see "Second derivation"). Percenta
 ## Data
 
 - Source: the public rows of the Promvia AI Source Index,
-  `https://promvia.app/api/public/ai-source-index/rows?week=<week>`, fetched 2026-10-07 for every
+  `https://promvia.ai/api/public/ai-source-index/rows?week=<week>`, fetched 2026-10-07 for every
   week the API lists (`weeksAvailable`): 2026-W36, W37, W38, W39, W40, W41. Saved unmodified in
   `raw/`. Licence CC BY 4.0. `analysisVersion` 2.
 - Panel: the same 40 fixed English buyer questions in every week (same `queryId`, same text, same

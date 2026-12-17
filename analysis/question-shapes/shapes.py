@@ -5,7 +5,7 @@ AI Source Index, W36-W41 2026 (3 Sep to 5 Oct), six answer engines, 40 fixed que
 Standard library only.
 
 Input : ../../data/raw/2026-W36.json ... 2026-W41.json, saved unmodified from
-        https://promvia.app/api/public/ai-source-index/rows?week=<week>
+        https://promvia.ai/api/public/ai-source-index/rows?week=<week>
 Output: results.json  every number, with its numerator and denominator
         shape_domain.csv  one line per (shape, domain): answers citing it, pooled and per week
 Run   : python3 shapes.py            (from this directory)

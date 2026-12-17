@@ -2,11 +2,11 @@
 
 How often the six answer engines of the panel (ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews, Google AI Mode) cite the same domain for the same question in the same week. Ten weekly runs, 3 September to 2 November 2026, 40 fixed questions. CC BY 4.0.
 
-Published as a guide: https://promvia.app/blog/ai-engines-cite-different-sources (Turkish: https://promvia.app/tr/blog/yapay-zeka-motorlari-farkli-kaynaklar).
+Published as a guide: https://promvia.ai/blog/ai-engines-cite-different-sources (Turkish: https://promvia.ai/tr/blog/yapay-zeka-motorlari-farkli-kaynaklar).
 
 ## Input
 
-`data/raw/2026-W36.json` … `2026-W45.json` in this repository. They are the same rows as https://promvia.app/api/public/ai-source-index/rows?week=2026-W36 … W45. We checked that row for row on 2026-11-03.
+`data/raw/2026-W36.json` … `2026-W45.json` in this repository. They are the same rows as https://promvia.ai/api/public/ai-source-index/rows?week=2026-W36 … W45. We checked that row for row on 2026-11-03.
 
 ## Definitions
 

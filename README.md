@@ -7,7 +7,7 @@ Which websites do AI answer engines cite, and do they keep citing them?
 
 Every week we ask the same 40 buyer questions to six answer engines (ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and Google AI Mode) and record every source each answer cites. This repository holds the raw rows of every published week, flat CSVs built from them, and the scripts behind our analyses, so anyone can check a number instead of trusting it.
 
-Live index: https://promvia.app/ai-source-index
+Live index: https://promvia.ai/ai-source-index
 
 Discussion: https://www.reddit.com/r/AISourceIndex/ (each Monday's results, a question of the day from these rows, and corrections)
 
@@ -26,7 +26,7 @@ Discussion: https://www.reddit.com/r/AISourceIndex/ (each Monday's results, a qu
 | `analysis/organic-vs-aio/` | Does Google's organic top 10 predict being cited by AI Overviews and AI Mode for the same question? 40 questions, runs of 28 Sep and 5 Oct 2026, organic top 10 of 6 Oct: `rows.csv`, `serp.csv`, `summary.md`. |
 | `analysis/server-logs-citations/` | promvia.app's own server logs joined to ChatGPT and Perplexity citations, 26 Aug to 5 Oct 2026: what the engines' crawlers did around a citation. `rows.csv`, `recount.py`, `summary.md`. |
 | `analysis/cross-engine/` | Do the six engines cite the same sources for the same question? Ten weekly runs, W36 to W45 2026: pairwise overlap, how many engines cite each domain, each engine's solo share and its week-over-week self-overlap. `cross_engine.py`, `per_week.py`, an independent Node recount and their outputs. |
-| `studies/first-eight-weeks/` | The first-eight-weeks study (W36 to W43 2026): `rows.csv` (11,667 rows), `results.json` (every published number) and `recount.py`, which rebuilds the numbers and prints `ALL MATCH`. Report: https://promvia.app/ai-source-index/first-eight-weeks |
+| `studies/first-eight-weeks/` | The first-eight-weeks study (W36 to W43 2026): `rows.csv` (11,667 rows), `results.json` (every published number) and `recount.py`, which rebuilds the numbers and prints `ALL MATCH`. Report: https://promvia.ai/ai-source-index/first-eight-weeks |
 
 Columns in both CSVs: `week, captured_at, instrument, query_id, question, shape, engine, role, status, failure_class`, then `domain` or `url`, then `no_answer` (added 2 December 2026, always the last column).
 
@@ -64,7 +64,7 @@ From `analysis/question-shapes/`:
 - Comparison-shaped URLs (vs, alternatives, compare) were 69.3% of the pages cited for compare questions and 2.9% for "best" questions.
 - consumerreports.org was cited only for "how do I choose" questions, in every run, and never for any other shape.
 
-Full write-up: https://promvia.app/blog/how-long-ai-citations-last
+Full write-up: https://promvia.ai/blog/how-long-ai-citations-last
 
 ## Updating
 
@@ -76,11 +76,11 @@ New weeks are published on the live index on Mondays. Re-running the fetch adds 
 
 ## Licence and citation
 
-The data is licensed under CC BY 4.0 (see `LICENSE`): use it for anything, with attribution to "Promvia AI Source Index" and a link to https://promvia.app/ai-source-index. The scripts are under the MIT licence (see `LICENSE-CODE`). `CITATION.cff` has a ready-made citation.
+The data is licensed under CC BY 4.0 (see `LICENSE`): use it for anything, with attribution to "Promvia AI Source Index" and a link to https://promvia.ai/ai-source-index. The scripts are under the MIT licence (see `LICENSE-CODE`). `CITATION.cff` has a ready-made citation.
 
 ## Who runs it
 
-The index is collected and published by Promvia (https://promvia.app), an AI visibility tracker made by Atlaven. We sell a product in this space; the index uses a fixed panel unrelated to our customers and is free to read, download and reuse. Questions or corrections: ops@atlaven.com.
+The index is collected and published by Promvia (https://promvia.ai), an AI visibility tracker made by Atlaven. We sell a product in this space; the index uses a fixed panel unrelated to our customers and is free to read, download and reuse. Questions or corrections: ops@atlaven.com.
 
 ## How to cite
 

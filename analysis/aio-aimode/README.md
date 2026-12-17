@@ -2,6 +2,6 @@
 
 Answers with no sources, per-question switching, and the overlap between the two surfaces: `aio_aimode.py` (Python), an independent Node cross-check (`crosscheck.mjs`) and their outputs (`results.json`, `crosscheck-output.txt`). CC BY 4.0.
 
-Input: the public rows at https://promvia.app/api/public/ai-source-index/rows?week=2026-W36 … W41, saved as `raw/<week>.json` (the same files as `data/raw/` in this repository).
+Input: the public rows at https://promvia.ai/api/public/ai-source-index/rows?week=2026-W36 … W41, saved as `raw/<week>.json` (the same files as `data/raw/` in this repository).
 
 First published as a GitHub gist on 2026-10-07; moved here on 2026-10-26.

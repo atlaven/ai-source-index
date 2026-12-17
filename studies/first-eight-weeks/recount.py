@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Recount every number in "What AI engines cite: the first eight weeks of the AI Source Index".
 
-Python 3.8+, standard library only. Report: https://promvia.app/ai-source-index/first-eight-weeks
+Python 3.8+, standard library only. Report: https://promvia.ai/ai-source-index/first-eight-weeks
 
     python3 recount.py rows.csv                      # rebuild every table from the published rows
     python3 recount.py rows.csv --check results.json # ...and compare with the published results
     python3 recount.py --raw DIR --check results.json
         # rebuild from the raw API responses instead (one file per week, as served by
-        # https://promvia.app/api/public/ai-source-index/rows?week=2026-W36 ... 2026-W43)
+        # https://promvia.ai/api/public/ai-source-index/rows?week=2026-W36 ... 2026-W43)
 
 This script is Promvia's SECOND derivation: the published results are computed by a separate
 TypeScript implementation, and a number is published only when both agree exactly.
